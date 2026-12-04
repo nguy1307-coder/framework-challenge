@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBM Support Portal</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main style="padding: 50px; text-align: center;">
+        <h1>IBM Support</h1>
+        
+        <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#chatDialog">
+          Start IBM Live Chat
+        </button>
+    </main>
+
+    <dialog class="dialog" id="chatDialog" aria-labelledby="chatDialogLabel">
+      <div class="dialog-header">
+        <h1 class="dialog-title" id="chatDialogLabel">IBM Support Assistant</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+      </div>
+      <div class="dialog-body">
+        <p><strong>IBM Message Bot:</strong> Hello! How can I help you today?</p>
+        <p><strong>You:</strong> I am having trouble accessing IBM Training.</p>
+      </div>
+      <div class="dialog-footer">
+        <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">End Chat</button>
+        <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#transferDialog">Talk to a Human</button>
+      </div>
+    </dialog>
+
+    <dialog class="dialog" id="transferDialog" aria-labelledby="transferDialogLabel">
+      <div class="dialog-header">
+        <h1 class="dialog-title" id="transferDialogLabel">Transferring Agent</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+      </div>
+      <div class="dialog-body">
+        <p>Please wait while we connect you to a human agent. Your current chat history has been saved.</p>
+      </div>
+      <div class="dialog-footer">
+        <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Close</button>
+        <button type="button" class="btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="#chatDialog">Return to Bot</button>
+      </div>
+    </dialog>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    
+</body>
+</html>
